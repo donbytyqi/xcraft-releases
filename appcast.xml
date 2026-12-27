@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Sun, 27 Dec 2026 16:06:15 +0100</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>The Git tab in Xcraft for iPhone loads much faster</li><li>A commit or a message from the iPhone no longer waits behind lists being loaded</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-18/Xcraft-1.0-18.dmg" type="application/octet-stream" sparkle:edSignature="2uCYaTALqxxGqsPB7Coo4AoYNcCHNL/juvw5n4HVFKjW51orGe9af9jSDxirUP8NBr+xhVdfnvKkZ6j2lagZAA==" length="12147366"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Sun, 27 Dec 2026 15:28:39 +0100</pubDate>
       <sparkle:version>17</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
