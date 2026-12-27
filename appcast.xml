@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Sun, 27 Dec 2026 21:19:32 +0100</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Usage is counted correctly: each turn adds only its own cost and tokens, for Claude Code, Codex and the other agents. Days that were counted too high are corrected once from your chats.</li><li>Xcraft for iPhone shows as connected in the menu bar as soon as this Mac is reachable, also after waking or changing networks.</li><li>Your iPhone no longer shows this Mac as last seen minutes ago while Xcraft is in the background.</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-21/Xcraft-1.0-21.dmg" type="application/octet-stream" sparkle:edSignature="anfg/q5zr3C7Rn2A8lelEa13hCHqH4vFrTsO5cI2SI2TuKzM7shWjGZRLIzllghUThXKMOcNBW/+pquX/5fXCg==" length="12172323"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Sun, 27 Dec 2026 17:46:06 +0100</pubDate>
       <sparkle:version>20</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
