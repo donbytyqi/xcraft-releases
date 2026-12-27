@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Sun, 27 Dec 2026 14:34:45 +0100</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Works with Xcraft for iPhone: turn it on in Settings, Account and scan the code to follow and steer your agents from your phone.</li><li>Run any coding agent on your Mac in a thread: Claude Code, Codex, Gemini and others, and hand one piece of work from agent to agent with a relay.</li><li>Review changes, commit, push and open pull requests, with a separate worktree for a thread when you want one.</li><li>Several terminals in a project, split right or down.</li><li>Dictate messages, attach files and pictures, and queue the next message while an agent works.</li><li>Rewind files to before any message.</li><li>The simulator an agent is using shows live in Preview.</li><li>Needs macOS 15 or later.</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-16/Xcraft-1.0-16.dmg" type="application/octet-stream" sparkle:edSignature="ZXGubmW3d17hPoE8WF6xrLlVX/mmEgC37IaH0BMWvuMfX98CRPbAo0I/0/ZR9z05B4Zt//ujk6LB7nPNStJ3AA==" length="12145251"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Thu, 01 Oct 2026 12:19:48 +0200</pubDate>
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
