@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 00:28:53 +0100</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Changes has two pickers: what to show (uncommitted, all of the branch&#x27;s changes, or one commit) and what to compare it with (where the branch started, or another branch)</li><li>A preview only shows a simulator its own thread&#x27;s agent is testing in, never another project&#x27;s</li><li>The preview no longer takes over a simulator something else booted while another is free</li><li>Clicks and keys reach a simulator the agent is using</li><li>The model picker lists agents down the side, with reasoning effort and fast mode, and a relay&#x27;s steps are set there too</li><li>Xcraft for iPhone sees how much of each agent&#x27;s plan is used and can compare branches and commits</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-22/Xcraft-1.0-22.dmg" type="application/octet-stream" sparkle:edSignature="roNunlsVEwafaYwIZ9hhDP1uldheqjIjF/xmy2fMU5AsTOQ99iJdIizV4Uiq4OGyp0rMXwfvY4wVwcKSF7XOCQ==" length="12329893"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Sun, 27 Dec 2026 21:19:32 +0100</pubDate>
       <sparkle:version>21</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
