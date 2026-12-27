@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Sun, 27 Dec 2026 17:01:42 +0100</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Xcraft for iPhone shows what to ask next in the message box, like the Mac</li><li>Dictation has its own button to stop it</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-19/Xcraft-1.0-19.dmg" type="application/octet-stream" sparkle:edSignature="/Jfb8kjxb3HSY1r0BuOos73tBQu8dJQck/+jpyzkaVR+F/HlnwTx2ZEHPYdM3YIB0WTS625RzHM8kIgCiwMwCw==" length="12154334"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Sun, 27 Dec 2026 16:06:15 +0100</pubDate>
       <sparkle:version>18</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
