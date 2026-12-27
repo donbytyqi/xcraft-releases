@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Sun, 27 Dec 2026 17:46:06 +0100</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Fixes a crash when the 3D simulator view is closed or rebuilt.</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-20/Xcraft-1.0-20.dmg" type="application/octet-stream" sparkle:edSignature="o/McOKqtlnDB/kW0NJTh4e3kv6wCzmhyAZUm02MRxz7q+Nrj9viqYTrMWoxjSH/jMQds9bGt9MdZpqKcS5IpCg==" length="12154715"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Sun, 27 Dec 2026 17:01:42 +0100</pubDate>
       <sparkle:version>19</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
