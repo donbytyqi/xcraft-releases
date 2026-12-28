@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 23:03:09 +0100</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Dictation has a new look: a live waveform, the time, Done to keep the text and X or Esc to cancel</li><li>Sending while you dictate waits for your last words</li><li>A thread stays under Active while something its agent started is still running, and for 30 minutes after you last worked in it</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-33/Xcraft-1.0-33.dmg" type="application/octet-stream" sparkle:edSignature="vvmRIKadfgeEoLPNqx5I0H7iwa6KSdHgCVI8ESWSjYg+CLV4u5NpGIPFsK6fQzVeaUANdYh1mpveCpOxOcMCAA==" length="12664304"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 22:28:33 +0100</pubDate>
       <sparkle:version>32</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
