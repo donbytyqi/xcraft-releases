@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 12:11:27 +0100</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Agents working on different apps at the same time each test in a simulator of their own</li><li>A preview stops showing a simulator once another thread&#x27;s agent turns to it, and follows its own agent to a new one</li><li>A file or picture you open before the agent has finished making it shows as soon as it&#x27;s ready</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-24/Xcraft-1.0-24.dmg" type="application/octet-stream" sparkle:edSignature="wIIPlw+joFvU5EhHcZcVTE1tJSUazTamKFnU0dElQZ8ftRfak9c/3uYtWabp4ppmWPdWchhHzvhrcYYj9tLNBg==" length="12389489"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 11:53:23 +0100</pubDate>
       <sparkle:version>23</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
