@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 00:34:28 +0100</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>A new thread shows the project&#x27;s whole name in its heading, however long it is</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-37/Xcraft-1.0-37.dmg" type="application/octet-stream" sparkle:edSignature="Vhct5FtjwecSrAlqiLHf/jQLKesoe8DAjdGZLZBAI1PPEWcTdQFG6oD0OtGMWZq9DYh5KHxcegMnXLA3YvhSDQ==" length="12705064"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Tue, 29 Dec 2026 00:14:41 +0100</pubDate>
       <sparkle:version>36</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
