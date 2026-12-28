@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 19:37:07 +0100</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Dictation shows each word as you say it, instead of a few seconds later, and corrects the text when you pause</li><li>Dictation catches your first words, even while it&#x27;s still getting ready</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-31/Xcraft-1.0-31.dmg" type="application/octet-stream" sparkle:edSignature="mL/pyi1PmSzqNRJK3CBokI+GkwS+zAO8bevCpDqWEc6X6iSJE0SPHeWnxadsJLCNc3jtFA32izNg0BsRTlVtCw==" length="12630864"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 18:43:00 +0100</pubDate>
       <sparkle:version>30</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
