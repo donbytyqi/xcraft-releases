@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 14:12:01 +0100</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Reasoning now shows the level each Claude model works at when you haven&#x27;t chosen one, instead of &quot;Default&quot;</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-26/Xcraft-1.0-26.dmg" type="application/octet-stream" sparkle:edSignature="tQSKIwLd+V2YPsup+RQVqqX7g/BM/mnnDsoigUF6HjyEkP1gHkBmMBkur7QoywWpOQ02ARl/7kc1lvOHfyR9Bw==" length="12410462"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 13:56:46 +0100</pubDate>
       <sparkle:version>25</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
