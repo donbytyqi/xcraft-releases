@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 00:14:41 +0100</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Copy an agent&#x27;s answer with the button under it</li><li>Messages and answers show their date and time</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-36/Xcraft-1.0-36.dmg" type="application/octet-stream" sparkle:edSignature="XmQHvjqwNnGG51Rv/dToUMDNIbyCRSG2ej/GjX0RqwE0wH4p3a/BuFPtNX1W1K/nfsd8dVRY2JlHbc6jKY91DA==" length="12699559"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Tue, 29 Dec 2026 00:00:09 +0100</pubDate>
       <sparkle:version>35</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
