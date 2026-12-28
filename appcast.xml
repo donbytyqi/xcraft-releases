@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 22:28:33 +0100</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Agents can open your website or web game in the Preview tab: just ask to see it</li><li>Agents know about Preview, Changes, Terminal, Runs and Issues, and point you there instead of to another app</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-32/Xcraft-1.0-32.dmg" type="application/octet-stream" sparkle:edSignature="isJXCe1bkv2ulu5dKsn/OGhtT6mb6YTQ7ygAySteilmyvPhg5Q+ph3UuaIN7c8pcNPOhF9LK9btucfWSUAUsAA==" length="12634775"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 19:37:07 +0100</pubDate>
       <sparkle:version>31</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
