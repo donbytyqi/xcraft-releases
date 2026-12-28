@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 11:53:23 +0100</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Changes always says what it&#x27;s compared with, and you can pick the last commit, main or any other branch right there</li><li>Changes opens much faster, and going back to a view you&#x27;ve already seen shows it at once</li><li>Pictures show as pictures in Changes, on the Mac and in Xcraft for iPhone</li><li>The total over Changes is always of what isn&#x27;t committed yet</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-23/Xcraft-1.0-23.dmg" type="application/octet-stream" sparkle:edSignature="AaHGuetHBsXs8THC5gKZZddiyvN7IVeKEuyi8xKbny9V64zflDxo7lXyf92kD+yZAh4o3rRH3aJ/xvHhrIgtCA==" length="12378496"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 00:28:53 +0100</pubDate>
       <sparkle:version>22</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
