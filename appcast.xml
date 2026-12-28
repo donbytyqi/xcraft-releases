@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 00:00:09 +0100</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Dictation no longer gets stuck on Listening or Done when your Mac is busy</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-35/Xcraft-1.0-35.dmg" type="application/octet-stream" sparkle:edSignature="1pN+BTKCI5dw3rqY4ZjdKj4sqJrK08Kjm2FawDoWg48TqDuOfEmpqt04YP1HWzYQCas1B9l+spnoqYw1++k/Cw==" length="12691946"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 23:32:09 +0100</pubDate>
       <sparkle:version>34</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
