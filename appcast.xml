@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 18:43:00 +0100</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Your projects now show their own icons in Xcraft for iPhone, from version 1.0.1 of the iPhone app</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-30/Xcraft-1.0-30.dmg" type="application/octet-stream" sparkle:edSignature="gyUbs60NLrO1WNvUmLlku+SrQfS7gH6uuOcu5WgZeOqkWQmvZIqqzdQMRrD6pzPwXHfimvwlL42f1XhNu5vlCA==" length="12575184"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 18:32:32 +0100</pubDate>
       <sparkle:version>29</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
