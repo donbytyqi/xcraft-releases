@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 13:56:46 +0100</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Xcraft for iPhone now shows how much of your Codex plan is used, without a turn having to run first</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-25/Xcraft-1.0-25.dmg" type="application/octet-stream" sparkle:edSignature="vNHhhLIwgRgtSyJmfGuSDOWYZUCc+R1CwLzksj0zQU06C2xK9mFoYFnVTkvy/Ph/2gdE57xwsYxjRAQIVu9MBg==" length="12397176"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 12:11:27 +0100</pubDate>
       <sparkle:version>24</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
