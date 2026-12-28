@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 18:32:32 +0100</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>A new projects list: what&#x27;s active is on top, and each project has its own icon, taken from the app or site when it has one</li><li>Code and text to copy in a reply have a new, clearer box with a Copy button. Long ones open in part</li><li>Settings &gt; General: text size in threads, the color of your messages, a sound switch for notifications, and a way to pause them</li><li>Xcraft for iPhone no longer gets a notification about a thread you have open in front of you on the Mac</li><li>Help &gt; Send Feedback writes to us</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-29/Xcraft-1.0-29.dmg" type="application/octet-stream" sparkle:edSignature="vPa10iEsa0J4LaT2k2ERVHAsug0s+6tKbbS65E/DP2ibgV8ZiMMpIiO9u/+VJb63Ah4P/AHVik6uXIaBmUzXCw==" length="12564164"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 14:43:38 +0100</pubDate>
       <sparkle:version>28</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
