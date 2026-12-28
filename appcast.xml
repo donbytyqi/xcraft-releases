@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 14:43:38 +0100</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>A thread now shows as working when the agent carries on by itself, such as after something it left running finishes. Before, the spinner, the menu bar and Xcraft for iPhone could say nothing was running</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-28/Xcraft-1.0-28.dmg" type="application/octet-stream" sparkle:edSignature="AwTGlE2LBopQL6suHt8wrkXkthKOLHcBsYpbz5KwVOb3jFjt85HbTogtQsLgy7bTWqBaXy89wug+nsPBfM6ICw==" length="12410099"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 14:26:52 +0100</pubDate>
       <sparkle:version>27</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
