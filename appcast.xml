@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Mon, 28 Dec 2026 23:32:09 +0100</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Ask any agent to open something in Preview and it does, in older threads too, instead of saying it can&#x27;t</li><li>Threads under Active show their project&#x27;s icon</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-34/Xcraft-1.0-34.dmg" type="application/octet-stream" sparkle:edSignature="ASeMpcx1wkE6Kq9lX12RLrvkv6GDEyvetk7PnxWhxcVLL3qRw+Y2fM5mj//TxshH/tZ9TPv3B5+Or3c3ESayCQ==" length="12673681"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Mon, 28 Dec 2026 23:03:09 +0100</pubDate>
       <sparkle:version>33</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
