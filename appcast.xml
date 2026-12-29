@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 13:17:05 +0100</pubDate>
+      <sparkle:version>40</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Xcraft uses much less energy while agents work</li><li>Switching between threads is faster, also while an agent is running</li><li>Opening Preview again and again no longer uses more and more memory</li><li>Fixed a stall of up to two minutes when many commands ran at once</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-40/Xcraft-1.0-40.dmg" type="application/octet-stream" sparkle:edSignature="qVDjYBWflginT17q93pzRLpsD9JWt/MHP6o1wLVH9uGYpj7fS19vd+BDaAbeWjNmxwwfmB35FXRT4ptEMky0CQ==" length="12750951"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Tue, 29 Dec 2026 01:15:58 +0100</pubDate>
       <sparkle:version>39</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
