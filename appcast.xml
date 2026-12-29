@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 17:53:02 +0100</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>When an agent uses a simulator, Preview shows it in any project, not just iPhone apps, with a switch back to the browser</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-46/Xcraft-1.0-46.dmg" type="application/octet-stream" sparkle:edSignature="rkfQN47sVqDdgRT68qXYnSXH+gA8i2kGXMccMPc5n6CisATnAfoAGMqmCzSOFp1GOfqwkWTJ7Bz3NbwN2l3/CA==" length="12889676"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Tue, 29 Dec 2026 17:00:29 +0100</pubDate>
       <sparkle:version>45</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
