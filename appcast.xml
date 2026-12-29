@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 15:51:55 +0100</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Preview no longer flashes while an agent works: the page reloads only when files it could use changed</li><li>The pointer turns into a hand over links in replies, including Open in Preview</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-44/Xcraft-1.0-44.dmg" type="application/octet-stream" sparkle:edSignature="aA5DobTPkltWuP+uEwRDkYpNdMnbPQ9EnpUTy2iIa12ToFwjn9i42abLIC/sPMdZXBw2GwgGjZCECQeh13SBDg==" length="12882411"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Tue, 29 Dec 2026 15:16:58 +0100</pubDate>
       <sparkle:version>43</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
