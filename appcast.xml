@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 15:16:58 +0100</pubDate>
+      <sparkle:version>43</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Open in Preview and links to files in replies work when you click them</li><li>Before you commit, push or open a pull request, you see the Git name and email it&#x27;s made with</li><li>Commands from Xcraft for iPhone are better protected against being repeated by someone else</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-43/Xcraft-1.0-43.dmg" type="application/octet-stream" sparkle:edSignature="1COPI8So0a4/ftxLJZxyegIrEH9gZf/np2f6GVq2eowo2p2FUK2MMPkZ8M8Bt1bJljHvBHdjPjHy8cmZCTq3AQ==" length="12854194"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Tue, 29 Dec 2026 14:22:38 +0100</pubDate>
       <sparkle:version>42</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
