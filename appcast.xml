@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 14:09:57 +0100</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Xcraft limits parallel work during development builds, with a lower limit in Low Power Mode.</li><li>Preview waits until you open it to rebuild after changes. Mac-only Xcode projects build for the Mac.</li><li>The message box and menu bar show the model an agent reports, with the selected or configured model as a fallback.</li><li>Long, idle threads use less memory. Large changes are easier to browse.</li><li>Commands handle timeouts more reliably, and agents working in the same project can save undo points safely.</li><li>Settings includes controls to compress undo history and clean up old build caches.</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-41/Xcraft-1.0-41.dmg" type="application/octet-stream" sparkle:edSignature="R7/wwzWCSXBkSoi97xz0n+G4Uz0fudNCgTqq2r6A4ZGVjBPHbl0tzlHOCs4hMEfzFkqwVvihffVC8Ac608DECA==" length="12846288"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Tue, 29 Dec 2026 13:17:05 +0100</pubDate>
       <sparkle:version>40</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
