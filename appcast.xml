@@ -6,6 +6,15 @@
     <language>en</language>
     <item>
       <title>Xcraft 1.0</title>
+      <pubDate>Thu, 31 Dec 2026 14:41:41 +0100</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Preview waits for the agent&#x27;s simulator to be ready and tries again until its screen shows, instead of staying empty</li><li>Large files an agent writes no longer keep the messages after them from reaching the iPhone app</li><li>A thread no longer looks busy after its agent finished because of helpers Xcode left open</li></ul>]]></description>
+      <enclosure url="https://github.com/donbytyqi/xcraft-releases/releases/download/v1.0-47/Xcraft-1.0-47.dmg" type="application/octet-stream" sparkle:edSignature="VVPKu+ZBjfZHquIUdSYu5bHRHFlR771hSa1E2exS8P1aSybZLYfhjgz4HqL7Nw7SqyxlLRBgb9RT/z6HUT35AA==" length="12898475"/>
+    </item>
+    <item>
+      <title>Xcraft 1.0</title>
       <pubDate>Tue, 29 Dec 2026 17:53:02 +0100</pubDate>
       <sparkle:version>46</sparkle:version>
       <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
